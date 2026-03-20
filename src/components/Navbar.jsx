@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Sun, Moon, Menu, X } from 'lucide-react';
+import { Sun, Moon, Menu, X, Home } from 'lucide-react';
 import './Navbar.css';
 
 const Navbar = ({ theme, toggleTheme }) => {
@@ -37,7 +37,8 @@ const Navbar = ({ theme, toggleTheme }) => {
     <header className={`navbar ${isScrolled ? 'scrolled' : ''}`}>
       <div className="navbar-container container">
         <div className="logo" onClick={() => scrollToSection('home')}>
-          Muskan<span className="logo-accent">.</span>
+          <Home size={20} className="home-icon-nav" />
+           Muskan<span className="logo-accent">.</span>
         </div>
         <nav className={`nav-elements ${isMobileMenuOpen ? 'active' : ''}`}>
           <ul>
