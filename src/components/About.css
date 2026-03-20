@@ -1,0 +1,120 @@
+.about {
+  background-color: transparent;
+  padding: 8rem 0;
+}
+
+.about-header {
+  text-align: center;
+  margin-bottom: 5rem;
+}
+
+.about-badge {
+  display: inline-block;
+  padding: 0.5rem 1.25rem;
+  background: var(--primary-glow);
+  color: var(--primary);
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  border: 1px solid var(--card-border);
+}
+
+.about-title {
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--text-color);
+}
+
+.about-title span {
+  color: var(--primary);
+}
+
+.about-content-v2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 4rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.about-main-text {
+  text-align: center;
+}
+
+.about-lead {
+  font-size: 1.4rem;
+  color: var(--text-color);
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  font-weight: 600;
+}
+
+.about-lead strong {
+  color: var(--primary);
+}
+
+.about-main-text p {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+.about-highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.highlight-card-v2 {
+  background: var(--glass-bg);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--glass-border);
+  padding: 2rem;
+  border-radius: 12px;
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  transition: var(--transition);
+}
+
+.highlight-card-v2:hover {
+  border-color: var(--primary);
+  transform: translateY(-5px);
+  background: var(--primary-glow);
+}
+
+.highlight-icon-circle {
+  width: 50px;
+  height: 50px;
+  background: var(--primary-glow);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+.highlight-info h3 {
+  font-size: 1.15rem;
+  color: var(--text-color);
+  margin-bottom: 0.5rem;
+}
+
+.highlight-info p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .about-title {
+    font-size: 2.25rem;
+  }
+
+  .about-lead {
+    font-size: 1.2rem;
+  }
+}
